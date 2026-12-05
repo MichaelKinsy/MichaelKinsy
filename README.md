@@ -8,7 +8,7 @@
 
 <img width="2160" height="256" alt="pig-reddit-mobile-2160x256" src="https://github.com/user-attachments/assets/c2c2ed95-3449-4342-8c21-6af5470aaf4d" />
 
-**One of those my is **PiG (Pi in Go)**, an HPE-sponsored community owned Go implementation of the [Pi coding-agent harness](https://github.com/earendil-works/pi).**
+**One my creations is **PiG (Pi in Go)**, an HPE-sponsored community owned Go implementation of the [Pi coding-agent harness](https://github.com/earendil-works/pi).**
 
 **[LinkedIn](https://www.linkedin.com/in/michael-kinsy-23356217a/) · [r/PiGCodingAgent](https://www.reddit.com/r/PiGCodingAgent/) · [x/PiGCodingAgent](https://x.com/PiGCodingAgent)**
 
